@@ -18,7 +18,7 @@ parser.add_argument('--step','-s', type=int, default=0, help="from which PE-pair
 parser.add_argument('--end','-e', type=int, default=False, help="on which PE-pair must end the prediction. PEP = batch*end")
 parser.add_argument('--window','-w', choices=[1048576, 524288, 131072,16384], default=1048576, type=int, help="the length of sequence to prediction")
 parser.add_argument('--use_dropped','-u', action='store_true', help="using PE-pairs even E or P falls out window")
-parser.add_argument('--fold','-f', type=int, default=0, help="model version of alphagenome")
+parser.add_argument('--fold','-f', type=int, default=1, help="model version of alphagenome")
 parser.add_argument('--centered','-c', choices=['tss', 'mut', 'mid'], default='tss', help="list of dirs with aligned TE reads")
 parser.add_argument('--seed', type=int, default=42, help="seed for sequence randomization")
 args=parser.parse_args()
