@@ -159,5 +159,5 @@ for step in range(args.step, args.end):
 	elif e2: df = df_dropped
 	else: break
 	
-	df.to_csv(f'{args.out}.{step}.{args.centered}.tsv',sep='\t',index=False)
+	df.to_csv(f'scores/{args.out}.{step}.{args.centered}.tsv',sep='\t',index=False)
 	del df_scored, df_short, df
